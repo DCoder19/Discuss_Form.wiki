@@ -1,5 +1,6 @@
 # Welcome to the Discuss_Form wiki!
-### Main server configuration:  
+## Main server configuration:  
+### **Domain name: www.discuzz.ml**
 The website has been deployed in an Ubuntu EC2 server in AWS (Amazon Web Services).  
 Config:
 Canonical, Ubuntu, 18.04 LTS, amd64 bionic image build on 2020-01-12  
